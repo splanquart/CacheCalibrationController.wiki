@@ -17,7 +17,9 @@ Vous pouvez utiliser par exemple :
 - la version web : https://web.esphome.io/
 
 ## le firmware
-Vous pouvez trouver les firmware dans les releases du projet : https://github.com/splanquart/CacheCalibrationController/releases.
-le firmware est le fichier `.bin` dans les releases. Par exemple https://github.com/splanquart/CacheCalibrationController/releases/download/v0.4.0/firmware.bin
+Prendre la derniere release disponible dans https://github.com/splanquart/CacheCalibrationController/releases.
+Le firmware est le fichier `firmware.bin`.
+
+Par exemple pour la release v0.4.0 : https://github.com/splanquart/CacheCalibrationController/releases/download/v0.4.0/firmware.bin
 
 # Configuration
