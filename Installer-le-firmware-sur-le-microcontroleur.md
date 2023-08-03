@@ -29,8 +29,13 @@ La procédure est relativement simple.
 1. enfoncer le bouton reset du microcontrôleur et rester appuyer
 1. connecter le microcontrôleur à l'ordinateur
 1. ouvrir le logiciel type ESPHOME Flasher
-1. selectioner le port com associer au microcontrôleur
-1. selectioner le firmware
+1. sélectionner le port com associer au microcontrôleur
+1. sélectionner le firmware
 1. cliquer sur "Flash ESP"
 
 # Configuration
+
+Lors du premier démarrage de votre microcontrôleur, le wifi n'est pas configuré. Il propose donc un hotspot wifi nommé `Cache_Calibration`. Vous pouvez donc vous connecter au wifi nommé `Cache_Calibration` et ensuite aller sur un navigateur à l'adresse : http://192.168.4.1/.
+Configurer alors votre réseaux wifi habituel afin que le microcontrôleur se connecter sur ce réseaux wifi. Une fois configuré, le microcontrôleur redémarre automatiquement et se connecte à votre réseaux wifi. Vous devez alors re-connecter votre ordinateur/smartphone à votre réseaux wifi.
+
+
