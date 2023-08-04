@@ -20,6 +20,8 @@ Vous pouvez utiliser par exemple :
 - ESPhome Flasher : https://github.com/esphome/esphome-flasher
 - la version web : https://web.esphome.io/
 
+[[/images/esphome-02.png]]
+
 Par exemple pour la release v0.4.0 : https://github.com/splanquart/CacheCalibrationController/releases/download/v0.4.0/firmware.bin
 
 ## Comment télécharger le firmware
