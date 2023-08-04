@@ -43,7 +43,7 @@ Votre microcontrôleur est alors accessible à l'adresse IP que votre réseaux l
 
 Un manière de s'assurer que la configuration Wifi est correct, c'est de constaté que le réseaux `Cache_Calibration` n'est plus disponible. C'est signe que le microcontrôleur est connecter sur votre wifi.
 
-## Configuration ASCOM
+## Connexion à ASCOM
 
 Pour l'utilisation de ce firmware pour le Cache Calibration du projet UVEX, je vous conseil d'installer les deux driver (switch et cache calibration) C'est notamment utile si vous voulez utiliser plus d'une lampe de calibration. Il s'agit d'une limite du protocole ASCOM ne prévois qu'une seule lampe de calibration dans un cover calibrater. Les autres lampe son alors disponible via les switch. 
 
@@ -73,3 +73,11 @@ Le firmware mis en téléchargement dans les releases (la v0.4.0 au moment où j
 - le relais 4 contrôle le moteur (via un unique relai). 
 - le relais 3 contrôle la lampe de calibration disponible via le device `Cover Calibrater`
 
+_Il y a des moyen de faire évoluer cela en fonction de vos besoins mais il faut avoir quelques compétence en développement et recompiler le firmware à partir des sources avec Arduino IDE._
+
+## Configuration
+
+Il y a une interface de configuration disponible directement depuis votre navigateur : 
+- soit en utilisant l'adresse IP de votre contrôleur
+- ou en allant dans le configuration du switch ou du cover calibrater
+- directement dans l'outils ASCOM Diagnostics
